@@ -1,1 +1,1 @@
-Welcome to the Fuse wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the Fuse wiki!
